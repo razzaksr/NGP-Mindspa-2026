@@ -1,0 +1,16 @@
+class Identify{
+	public void accept(String role){
+		System.out.println("What requested ");
+		role = switch(role){
+			case "fde"->"forward deployed engineer";
+			case "fsd"->"full stack developer";
+			case "pmp"->"Poroject Management";
+			default:"Software Developer";
+		};
+	}
+	public static void main(String[] term){
+		Identify id = new Identify();
+		String myRole = "fsd";
+		id.accept(myRole);
+	}
+}

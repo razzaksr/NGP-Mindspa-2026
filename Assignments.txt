@@ -1,14 +1,19 @@
 Assignments:
+
+December 10:
+• 1672 - Richest Customer Wealth [Easy]
+ • 566 - Reshape the Matrix [Easy]
+
+December 9:
+• 263 – Ugly Number [Easy]
+• 1952 – Three Divisors (Easy)
+•1281. Subtract the Product and Sum of Digits of an Integer
+
+
+
 December 7 and 8:
 "• 2119. A Number After a Double Reversal [Easy]
 • 2413 Smallest Even Multiple [Easy]"
 
 "• 202 - Happy Number [Easy]
 • 1979 - Find Greatest Common Divisor of Array [Easy]"
-
-
-
-December 9:
-• 263 – Ugly Number [Easy]
-• 1952 – Three Divisors (Easy)
-•1281. Subtract the Product and Sum of Digits of an Integer
