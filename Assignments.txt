@@ -1,5 +1,9 @@
 Assignments:
 
+December 11:
+• 14 - Longest Common Prefix [Easy]
+ • 8 - String to Integer (atoi) [Medium]
+
 December 10:
 • 1672 - Richest Customer Wealth [Easy]
  • 566 - Reshape the Matrix [Easy]
