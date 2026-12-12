@@ -1,5 +1,11 @@
 Assignments:
 
+December12:
+• 67 - Add Binary [Easy]
+• 268 - Missing Number [Easy]
+• 448 - Find All Numbers Disappeared in an Array [Easy]
+• 217 - Contains Duplicate [Easy]
+
 December 11:
 • 14 - Longest Common Prefix [Easy]
  • 8 - String to Integer (atoi) [Medium]
