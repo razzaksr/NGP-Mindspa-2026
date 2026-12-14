@@ -1,6 +1,11 @@
 Assignments:
 
-December12:
+December 14:
+ • 242 - Valid Anagram [Easy]
+"• 387 - First Unique Character in a String [Easy]
+ • 451 - Sort Characters By Frequency [Medium]"
+
+December 12:
 • 67 - Add Binary [Easy]
 • 268 - Missing Number [Easy]
 • 448 - Find All Numbers Disappeared in an Array [Easy]
