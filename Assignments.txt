@@ -1,5 +1,11 @@
 Assignments:
 
+December 15:
+• 1472 - Design Browser History [Medium]
+• 933 - Number of Recent Calls [Easy]
+• 1396 - Design Underground System [Medium]
+
+
 December 14:
  • 242 - Valid Anagram [Easy]
 "• 387 - First Unique Character in a String [Easy]
