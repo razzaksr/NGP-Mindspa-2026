@@ -1,5 +1,12 @@
 Assignments:
 
+December 16:
+29 - Divide Two Integers 
+8 - String to Integer (atoi)
+3959 – Check Good Integer
+6. Zigzag Conversion
+
+
 December 15:
 • 1472 - Design Browser History [Medium]
 • 933 - Number of Recent Calls [Easy]
