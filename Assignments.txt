@@ -1,6 +1,12 @@
 Assignments:
 
-December 19:
+December 22:
+720 – Longest Word in Dictionary
+1656 - Design an Ordered Stream 
+2336 - Smallest Number in Infinite Set 
+2241 – Design an ATM Machine
+
+December 21:
 1286 - Iterator for Combination
 1600 - Throne Inheritance
 
@@ -20,17 +26,15 @@ December 16:
 3959 – Check Good Integer
 6. Zigzag Conversion
 
-
 December 15:
 • 1472 - Design Browser History [Medium]
 • 933 - Number of Recent Calls [Easy]
 • 1396 - Design Underground System [Medium]
 
-
 December 14:
- • 242 - Valid Anagram [Easy]
-"• 387 - First Unique Character in a String [Easy]
- • 451 - Sort Characters By Frequency [Medium]"
+• 242 - Valid Anagram [Easy]
+• 387 - First Unique Character in a String [Easy]
+• 451 - Sort Characters By Frequency [Medium]
 
 December 12:
 • 67 - Add Binary [Easy]
@@ -49,13 +53,12 @@ December 10:
 December 9:
 • 263 – Ugly Number [Easy]
 • 1952 – Three Divisors (Easy)
-•1281. Subtract the Product and Sum of Digits of an Integer
+•1281 -- Subtract the Product and Sum of Digits of an Integer
 
+December 8:
+• 2119. A Number After a Double Reversal [Easy]
+• 2413 Smallest Even Multiple [Easy]
 
-
-December 7 and 8:
-"• 2119. A Number After a Double Reversal [Easy]
-• 2413 Smallest Even Multiple [Easy]"
-
-"• 202 - Happy Number [Easy]
-• 1979 - Find Greatest Common Divisor of Array [Easy]"
+December 7:
+• 202 - Happy Number [Easy]
+• 1979 - Find Greatest Common Divisor of Array [Easy]
