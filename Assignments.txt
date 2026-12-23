@@ -1,5 +1,10 @@
 Assignments:
 
+December 23:
+65 – Valid Number
+121 – Best Time to Buy and Sell Stock
+
+
 December 22:
 720 – Longest Word in Dictionary
 1656 - Design an Ordered Stream 
