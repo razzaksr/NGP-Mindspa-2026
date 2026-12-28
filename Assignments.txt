@@ -1,5 +1,11 @@
 Assignments:
 
+December 28:
+1845 - Seat Reservation Manager [Medium]
+2034 - Stock Price Fluctuation [Medium]
+190 - Reverse Bits [Easy]
+421 - Maximum XOR of Two Numbers in an Array [Medium]
+
 December 23:
 65 – Valid Number
 121 – Best Time to Buy and Sell Stock

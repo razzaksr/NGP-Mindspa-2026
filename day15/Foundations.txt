@@ -1,0 +1,760 @@
+Programming:
+	solve the real time issue by offering solution/ software:
+		requirement need to very clear
+	solve the competitive questions by logical building
+		understand problem statement by reading it at least 2 or 3
+		building logic:
+			syntax
+			fundamentals: 
+				compile
+				run
+				variables
+				operators
+				functions
+				decision making 
+				loop statement
+			
+
+Flipkart:
+	Data Handling: variables, array, collections, files, database
+		mobile, email, Address, Name, password
+	Features/ Operations: functions(decision making, loop, algorithms)
+		kart>> add, remove, modify, place order
+		wish list>> add, remove, modify
+		orders>> place, track, cancel, return, refund
+	
+Problem solving:
+	second largest distinct element:
+	data: 
+		no of elements
+		actual values
+		output
+	actions:
+		array traverse>> loop
+		every traverse:
+			decision making 
+			swap secondLargest 
+
+example:		
+5
+12 45 89 12 67 92
+
+12,45,89,67,92
+89
+
+
+
+Data types:
+
+
+String: inbuilt class>> java.lang
+
+
+	
+Java:
+	Java Development Kit: build and run
+		JavaRuntimeEnvironment: Execution
+			8000+ inbuilt classes into 			packages according to the usage:
+	java.io>> Streams, Reader/Writers		
+		java.util
+		java.lang
+		java.sql
+		java.net
+		java.awt
+
+		Platform Independent
+
+		parses:
+			1. compiler>> Hi.java
+				javac Hi.java
+					Hi.class
+					bytecode(ASCII+UNI)
+				
+	JavaVirtualMachine:
+			2. Interpreter
+				Hi.class into machine code
+			Memory 
+
+
+CMD:
+	java --version
+
+Keywords: 52+ 
+Comments
+Identifiers:
+	variable/functions	>> camelNotation
+		eg: nextInt, readLine, addFirst
+	Class:	CaptalizeClass
+	package: small.cases
+
+Data types:
+	int(4), long(8), short(2)
+	float(4), double(8)
+
+	float ctc = 4.5f;
+	long aadhaar = 9876545678654L;
+	
+	byte(1)
+	char(2)
+	Boolean
+Operators
+Separators
+Wrapper Classes: Integer, Character, Double, Float, Boolean, Byte, Short, Long
+
+Literal Object: Wrapper, String, Object
+	Long mobileNo=87654345678L;
+Non literal Object:
+	Long mobileNo = new Long(876545678L);
+
+
+
+Java Syntax:
+	class 
+
+
+
+Type Conversion:
+	Type Casting: between data types
+	Type Parsing: From String to Other types using its respective Wrapper class parse method
+
+
+Decision making:
+	if>>
+		if
+		if else
+		if else if ladder..... else
+		nested if
+	switch:
+		switch(choice){
+			case :break;....default;
+		}
+	var = switch(choice){case -> ;....default;}
+
+
+String:
+	equals>> Boolean with case sensitive
+	equalsIgnoreCase>> Boolean with case insensitive
+	compareTo >> int >> 0>> equals, -32 >> A-a
+						,32>> a-A with case sensitive
+	compareToIgnoreCase>> case insensitive
+
+
+
+Short circuit:
+	check only one condition
+
+
+
+
+Control statements:
+	decide which action need to perform based on user input
+
+Loop Statements:
+	repeat statements or block in certain time sequentially
+
+methods:
+	reusable statements to be called by caller whenever required
+
+	syntax:
+		modifiers returntype methodName(parameters){
+			// method block
+		}
+
+	return type/ paramaters>> primitive data types, Class, array
+
+
+	Signature:
+		nameOfMethod and parameters
+
+	types:
+		In built: toString, nextLine, fill, 
+		user defined:
+			
+
+
+
+Multidimen:
+	int[][] alpha=new int[2][5];
+	alpha.length		>> 2
+	alpha[1].length		>> 5
+
+
+
+
+
+
+
+1572
+
+
+
+
+
+
+
+
+
+String:
+	literal/String pool >> String alpha="1343546"
+	Non literal 	>> String beta = new String("Cyber");
+
+	compareTo, compareToIgnoreCase
+	equals, equalsIgnoreCase
+	length, charAt
+	toUpperCase, toLowerCase
+	substring, split, trim, replace,contains
+	concat, matches,
+	String.valueOf(int/double/char)
+	toCharArray, getBytes, intern, startWith, endWith
+
+StringTokenizer:	delimiter>> , ;  .
+	countTokens
+	hasMoreTokens
+	nextToken
+
+
+
+
+
+344
+
+public void reverseString(char[] s) {
+        int start=0, end=s.length-1;
+        while(start<end){
+            char temp = s[start];
+            s[start]=s[end];
+            s[end]=temp;
+            start++;end--;
+        }
+    }
+
+
+
+
+58
+
+
+
+151
+
+
+
+Mutable: updates automatically
+capacity>> 16
+StringBuilder >> not thread safe>> allows concurrency
+StringBuffer	> thread safe>> one at a time
+
+	append, toString, insert, delete, reverse, length, capacity
+	
+
+
+
+Regular Expression:
+	[a-z]		
+	[A-Z]
+	[0-9]
+	+		>> one more exitance
+	*		>> zero more existance
+	^	begin//exclude
+	$	ends
+	{min,max}	set minn and max no of chars
+	?.
+	
+
+
+1108
+
+	public String defangIPaddr(String address) {
+        	return address.replace(".","[.]");
+	}
+
+
+443
+
+
+Exception Handling:
+	Throwable>> interface
+
+	Error:
+		Compile time: while development
+			syntax, standards, 
+		Run time: while executing
+			other parametrs
+	Exception:
+		due to abnormal activity/condition app/code terminates abnormally/incomplete
+		it can be handled by developer
+
+		Compile/checked:	
+			eg: 
+				IOException
+				InterruptedException...
+				
+		RuntimeException/Unchecked:
+			eg:
+			NumberFormatException
+			InputMismatchException
+
+		Objective of handle:
+			1. let the code/app complete
+			2. Another chance
+
+		Handling:
+			1. throws at method signature
+			2. try{
+				// probable statement would cause exception
+			}catch(ExceptionClass obj){
+				// handling
+			}finally{
+				// eventual message
+			}
+		
+
+		common Exception class members:
+			1. getMessage
+			2. printStackTrace
+
+
+
+		single try.. catch
+		try.. catch...catch..catch...
+		try....catch
+			try..catch
+		try..catch(exception1|exception2)
+		
+
+
+	throws >> handle exception at signature
+	throw>> forward exception from one to another 		block
+
+	Custom Exception: 
+		1. inherit from RuntimeException
+		2. default message
+		3. try to catch forward has to be done 				using throw
+		
+	
+
+
+	Collection framework:
+		Iterable	>> interface
+		Collection
+			List		>> ArrayList, 
+						LinkedList
+							add/addLast,addFirst,add(pos)
+							get(pos),getFirst,getLast
+							remove/removeFirst, removeLast, remove(obj)
+
+
+							
+			Set		>> add, remove, contains, removeAll, retainAll
+				>> HashSet, 
+					LinkedHashSet,
+					 TreeSet
+				
+
+		Generic>> ArrayList obj = new ArrayList
+
+		Non generic>> any type of objects
+
+
+		
+	
+
+
+		349
+
+
+Sorting Collection:
+sort()
+
+
+Comparable<T> interface used to perform custom sortings on List type of classes
+	compareTo(Object o)
+		
+
+implements in POJO class
+override compareTo method in pojo
+
+
+Comparator>> java.util
+	1. implementations:
+		a.while initializing collection storage itself
+		b. create as separate entity
+	2. compare(obj1, obj2)
+	
+	Lambda Expression:
+		paramarater->{}
+
+		
+
+	Stream:
+		work with array:
+			Arrays.toString()
+			Arrays.sort()
+			Arrays.fill
+			Arrays.stream():
+				forEach>> iterate
+				map -> iterate and 							update
+				filter -> iterate and 							shortlist
+		work with collections
+
+
+		Queue/Deque: FiFo
+offer/offerFirst/offerLast, poll/pollFirst/pollLast, peek(), size
+			ArrayDeque
+			PriorityQueue(heap)
+				min heap
+				max heap
+
+
+
+
+		1047
+
+
+
+
+
+
+414
+
+
+
+
+
+
+
+
+
+Map: entry>> {key : value}
+		put
+		putIfAbsent
+		get
+		getOrDefault
+		remove()
+		containsKey
+		containsValue
+		keyset
+		values
+
+	LinkedHashMap, HashMap, Hashtable, 	TreeMap
+
+
+
+
+
+347
+
+
+
+
+
+
+
+Object Oriented Programming:
+
+	to ensure software/code is secure and reusable
+
+	
+	Class:
+			grouping data(attributes) and its features(methods)>> Properties/ members
+		scope: static>> Arrays.toString, length, Math.max,
+					Integer.parseInt
+				non static>> out.println();
+
+	Object:
+			Permission/ authentication to access class members
+
+
+	Polymorphism
+	Encapsulation
+	Inheritance
+	Abstraction
+
+
+
+
+
+
+	ycj-wtgr-gje
+
+
+
+
+
+Garbage Collector:
+	automatically invokes as soon as block exit to free the memory allocated for local members
+	if you wish to invoke manually
+		1. Defer the object
+		2. Call System.gc()
+
+
+
+
+
+
+
+
+Class level/ global Scope>> class members(data/methods)
+Local scope>> objects, variables created inside/as parameter in method, loops, control statement
+Instance block>> whenever object has created
+static block>> prior to main
+toString>> inbuilt method it can be override in our class, will be invoked whenever object has used in side print or assigned to another string
+
+
+
+Constructor:
+	block contains parameters, name just like class 
+	
+	initialize object members while creating it
+	executes before any other user defined methods, prior over methods so we can write any logic to be executed by 		all before any user defined action:
+		eg: pin validation before withdrawl, deposit, mini statement, balance check
+	
+
+
+1603
+
+
+
+
+
+
+
+
+
+
+Encapsulation/ Data Hiding:
+	private data members
+	public setters and getters>>methods
+		setters used to assign values to private member
+			syntax:
+				accountBalance>> private
+				setAccountBalance(param)
+		getters used to read values of private member
+				getAccountBalance()
+					
+					
+					write				read
+		one by one	setter			getter
+		all			param cons		toString()
+	
+
+	Immutable class:
+		1. final data members
+		2. modify class into final class
+
+	Defensive copy:
+		implementation:
+			create copy from parameterized constructor arg, instead of direct assignment 
+			return the copy when getter called
+		Behaviour:		
+			changing the original does not affect the object(member).
+			changing the returned(member) does not affect the original.
+
+Visibility Matrix:
+Modifiers:				class				data					method
+
+public 			project/app level access     global				global
+
+private 				class level access
+
+static			Can be called via 		single copy to all		need object to call 
+					ClassName 			objects				any non static
+														from this static block
+
+final                          cannot be inherited		cannot modify			cannot override
+
+default			package public, so 		package level			package level
+				need to import
+
+protected			inherit level access to outside package, since package private
+
+
+
+Inheritance: is a relationship
+	enhance object reusability, copy properties from super/parent/base class to derived/child class
+
+	implementations:
+		1. extends		>> derived class extends parent class
+							derived interface extends parent interface
+
+		2. implements		>> derivedclass implements baseinterface
+							pojo implements Comparable
+
+	types:
+		single			eg: youtube extends google
+		multi level		eg: thread extends insta, insta extends google
+		hierarchy			eg: leetcode extends google, linkedin extends google, 
+							indeed extends google
+		hybrid			eg: 
+		multiple
+		
+
+
+
+
+		Inner Class:
+			static member class
+			non static member class
+			local inner class
+			anonymous inner class
+
+
+		Composition:
+			has a relationship
+
+
+Polymorphism:
+	Compile/ Static/ Overloading: within a same class
+		signature's param should distinct among each by,
+			order, count, type
+		a. constructor
+		b. method
+		
+		overloading resolution rule: exact, primitive widening, boxing/unboxing, vararg
+
+	Run/ Dynamic/ Overriding: happens between class's who participated in 	inheritance
+		no changes even in signature's param and return type
+		
+		1. static, final methods can't be overridden
+		2. dynamic dispatching: reference type, object type
+			only overridden methods can be called from parent reference
+			eg: List list = new ArrayList()
+
+	Covariant return types:
+		creating variants to based and derived of different set
+
+	
+
+355
+
+
+
+
+	Object Class:
+		equals
+		toString
+		getClass
+		hashCode
+		clone
+
+Abstraction:
+	hiding the methods logic
+
+	Abstract method >> method without body, just declaration, will be defined at the place where its inherited/overridden
+	Non Abstract method >> method with definition/body
+	
+
+	inorder to create abstract method the following options only available:
+		1. abstract class
+		2. interface
+
+
+
+
+
+
+Task:
+	Create abstract class Offer and implement in following two derived class 
+	Offer:
+		data member: {"sigma":756000,"delta":851000,"zeta":910000,"alpha":951000}
+		abstract method: discount
+
+	1. Manufacturer Offer: discount with 10000 if its sigma and delta otherwise 15000
+	2. Dealer Offer: discount with 10000+7000(Accessories part) if its sigma and delta, 20000 otherwise
+
+
+
+
+interface >> another component like a class
+	data members	>> need to initialize, final behaviour can't modify
+	member functions	>> abstract methods
+
+	multiple inheritance
+	concreate/ non abstract methods>> default, static and private
+	
+	marked interface
+	functional interface
+
+
+
+
+
+	Generics >> type specific
+	Non Generic>> all types
+
+		Boundary param
+			Single bound
+			Multiple bound
+	
+		Wild card:
+			unbound
+			upper>> producer extends
+			lower>> consumer super
+			
+		
+		Type Erasure:
+			Limitations:
+			<T>  erased at runtime then becomes Object
+			T[]  can't create object directly>> T[] arr = new T[]
+			primitive types not allowed
+
+	
+	Enumerators:
+		Enum Identifier{
+			labels(description)
+			.....
+		}
+
+	
+
+	Sealed Class:
+		Restrict who can derive/ inherite
+		
+	record:
+		data transfer object >> dto
+			web >> json/ rest api
+
+File Handling : 
+	open
+	write
+	read
+	close
+ java.io
+	File					>> referring files in system
+	IOException			>> need to handle whenever methods from io package called
+	FileReader			>> characters
+	FileWriter				>> character
+	Stream:	bytes
+		InputStream		>> read(file, keyboard)
+			DataInputStream
+			FileInputStream
+			ObjectInputStream
+			....
+		OutputStream		>> write(file, console screen)
+			DataOutputStream
+			FileOutputStream
+			ObjectOutputStream
+			....
+	
+
+		Write
+		Read
+		Append>> read , concat, write
+
+
+	Serialization: Serializable>> marked interface
+		writing objects into file>> encoded >> ObjectOutputStream
+	Deserialization:
+		reading objects from file>> decoded >> ObjectInputStream
+
+
+
+	
+
+
+
+
+
+
+
+
