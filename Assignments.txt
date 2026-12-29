@@ -1,5 +1,9 @@
 Assignments:
 
+December 29:
+165. Compare Version Numbers
+189. Rotate Array
+
 December 28:
 1845 - Seat Reservation Manager [Medium]
 2034 - Stock Price Fluctuation [Medium]
