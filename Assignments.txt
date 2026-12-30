@@ -1,5 +1,10 @@
 Assignments:
 
+December 30:
+224. Basic Calculator
+273. Integer to English Words
+2094. Finding 3-Digit Even Numbers
+
 December 29:
 165. Compare Version Numbers
 189. Rotate Array
