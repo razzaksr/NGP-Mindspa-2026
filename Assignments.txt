@@ -1,5 +1,9 @@
 Assignments:
 
+December 31:
+153 - Find Minimum in Rotated Sorted Array
+493 - Reverse Pairs
+
 December 30:
 224. Basic Calculator
 273. Integer to English Words
@@ -18,7 +22,6 @@ December 28:
 December 23:
 65 – Valid Number
 121 – Best Time to Buy and Sell Stock
-
 
 December 22:
 720 – Longest Word in Dictionary
